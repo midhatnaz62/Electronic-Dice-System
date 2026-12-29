@@ -14,7 +14,7 @@ The circuit uses six LEDs to represent the numbers of a dice. The NE555 Timer ge
 - Resistors
 - Capacitor
 - Push Button / Switch
-- 5V Power Supply
+- 9V Power Supply
 - Breadboard
 - Jumper Wires
 
